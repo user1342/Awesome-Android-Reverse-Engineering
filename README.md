@@ -105,6 +105,7 @@ Awesome-Android-Reverse-Engineering is an amazing list for people who work in ta
   - [☆ FriDump](https://github.com/Nightbringer21/fridump) - Uses Frida to dump memory of running apps.
   - [jnitrace](https://github.com/chame1eon/jnitrace) - Frida-based JNI API tracer.
   - [☆ Binder Trace](https://github.com/foundryzero/binder-trace) - Intercepts and parses Android Binder messages.
+  - [DoppId](https://github.com/andrielc/doppid) - Zygisk module that swaps `android_id`, advertising ID, app set ID and Widevine device ID for selected apps, at the settings file and Binder boundary, without injecting into the app’s Java code.
 
 ### Decompilers
 - [☆ JADX](https://github.com/skylot/jadx) - Decompiles APKs into Java source code.
